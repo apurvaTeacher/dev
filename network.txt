@@ -1,0 +1,9 @@
+switch1,2,3
+router
+
+automation started
+
+CICD
+Ansible
+Docker
+
